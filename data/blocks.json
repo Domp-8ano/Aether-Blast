@@ -1,0 +1,97 @@
+{
+  "pieces": [
+    {
+      "id": "monomino",
+      "name": "Single",
+      "shape": [[1]],
+      "difficulty": 1,
+      "weight": 5
+    },
+    {
+      "id": "domino-h",
+      "name": "Domino Horizontal",
+      "shape": [[1, 1]],
+      "difficulty": 1,
+      "weight": 4
+    },
+    {
+      "id": "domino-v",
+      "name": "Domino Vertical",
+      "shape": [[1], [1]],
+      "difficulty": 1,
+      "weight": 4
+    },
+    {
+      "id": "tromino-i-h",
+      "name": "I-Tromino Horizontal",
+      "shape": [[1, 1, 1]],
+      "difficulty": 2,
+      "weight": 3
+    },
+    {
+      "id": "tromino-i-v",
+      "name": "I-Tromino Vertical",
+      "shape": [[1], [1], [1]],
+      "difficulty": 2,
+      "weight": 3
+    },
+    {
+      "id": "tromino-l",
+      "name": "L-Tromino",
+      "shape": [[1, 1], [1, 0]],
+      "difficulty": 2,
+      "weight": 3
+    },
+    {
+      "id": "tetromino-o",
+      "name": "O-Tetromino (Square)",
+      "shape": [[1, 1], [1, 1]],
+      "difficulty": 3,
+      "weight": 2
+    },
+    {
+      "id": "tetromino-i-h",
+      "name": "I-Tetromino Horizontal",
+      "shape": [[1, 1, 1, 1]],
+      "difficulty": 3,
+      "weight": 2
+    },
+    {
+      "id": "tetromino-i-v",
+      "name": "I-Tetromino Vertical",
+      "shape": [[1], [1], [1], [1]],
+      "difficulty": 3,
+      "weight": 2
+    },
+    {
+      "id": "pentomino-f",
+      "name": "F-Pentomino",
+      "shape": [[0, 1, 1], [1, 1, 0], [0, 1, 0]],
+      "difficulty": 4,
+      "weight": 1
+    },
+    {
+      "id": "nonomino",
+      "name": "3x3 Square",
+      "shape": [[1, 1, 1], [1, 1, 1], [1, 1, 1]],
+      "difficulty": 5,
+      "weight": 0.5
+    }
+  ],
+  "colors": [
+    { "id": "red", "hex": "#ef4444", "name": "Red" },
+    { "id": "blue", "hex": "#3b82f6", "name": "Blue" },
+    { "id": "green", "hex": "#22c55e", "name": "Green" },
+    { "id": "yellow", "hex": "#eab308", "name": "Yellow" },
+    { "id": "purple", "hex": "#a855f7", "name": "Purple" },
+    { "id": "orange", "hex": "#f97316", "name": "Orange" },
+    { "id": "cyan", "hex": "#06b6d4", "name": "Cyan" },
+    { "id": "pink", "hex": "#ec4899", "name": "Pink" }
+  ],
+  "scoring": {
+    "basePlacement": 10,
+    "lineClear": 100,
+    "multiLineBonus": 1.5,
+    "comboMultiplier": 0.5
+  }
+}

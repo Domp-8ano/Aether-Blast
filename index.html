@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aether</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,400&family=Work+Sans:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="aether">
+        <!-- Living atmosphere -->
+        <div class="atmosphere">
+            <div class="breath breath-1"></div>
+            <div class="breath breath-2"></div>
+            <div class="breath breath-3"></div>
+        </div>
+        
+        <!-- Constellation particles -->
+        <div class="stars" id="stars"></div>
+
+        <!-- The Experience -->
+        <main class="realm">
+            <!-- Essence Display -->
+            <header class="essence">
+                <div class="orb">
+                    <div class="orb-inner">
+                        <span class="orb-label">Score</span>
+                        <span class="orb-value" id="essence">0</span>
+                    </div>
+                    <div class="orb-glow"></div>
+                </div>
+                
+                <div class="seal">
+                    <div class="glyph">
+                        <div class="g-1"></div>
+                        <div class="g-2"></div>
+                        <div class="g-3"></div>
+                    </div>
+                    <span class="seal-text">AETHER</span>
+                </div>
+                
+                <div class="orb orb-zenith">
+                    <div class="orb-inner">
+                        <span class="orb-label">Best</span>
+                        <span class="orb-value" id="zenith">0</span>
+                    </div>
+                    <div class="orb-glow"></div>
+                </div>
+            </header>
+
+            <!-- The Construct -->
+            <section class="construct">
+                <div class="temple">
+                    <div class="temple-aura"></div>
+                    <div class="temple-frame">
+                        <div id="grid" class="grid">
+                            <!-- Cells manifest -->
+                        </div>
+                        <div id="specter" class="specter hidden"></div>
+                    </div>
+                </div>
+                
+                <!-- Flow manifestation -->
+                <div id="flow" class="flow"></div>
+            </section>
+
+            <!-- The Reservoir -->
+            <section class="reservoir">
+                <div class="pool">
+                    <div id="pool" class="shards">
+                        <!-- Shards manifest -->
+                    </div>
+                </div>
+                <p class="whisper">Touch · Hold · Release</p>
+            </section>
+        </main>
+
+        <!-- The Threshold -->
+        <div id="threshold" class="veil">
+            <div class="portal">
+                <div class="mandala">
+                    <div class="m-ring r-1"></div>
+                    <div class="m-ring r-2"></div>
+                    <div class="m-ring r-3"></div>
+                    <div class="m-center"></div>
+                </div>
+                <h1 class="portal-title">Aether</h1>
+                <p class="portal-subtitle">A moment of tranquility</p>
+                <button id="commence" class="rift" type="button">
+                    <span>Play</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- The Culmination -->
+        <div id="culmination" class="veil hidden">
+            <div class="portal completion">
+                <div class="culmination-essence">
+                    <div class="essence-circle">
+                        <span class="circle-value" id="final">0</span>
+                    </div>
+                </div>
+                <div id="milestone" class="milestone hidden">New Best</div>
+                <button id="again" class="rift rift-return" type="button">
+                    <span>Play Again</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
